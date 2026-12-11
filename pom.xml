@@ -15,6 +15,7 @@
     <modules>
         <module>dist-example-parent</module>
         <module>dist-example-dependencies</module>
+        <module>dist-example-base</module>
     </modules>
 
     <properties>
